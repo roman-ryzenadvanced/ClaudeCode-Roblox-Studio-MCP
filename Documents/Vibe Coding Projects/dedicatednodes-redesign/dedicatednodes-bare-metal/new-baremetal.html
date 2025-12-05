@@ -4319,7 +4319,7 @@ var wpcf7 = {
                         }
                     });
 
-                    renderDynamicOptions(options, true, preselected);
+                    renderDynamicOptions(options, true, preselected, storageRequirements);
                     
                 } else {
                     renderFallbackOptions(container);
@@ -4674,7 +4674,7 @@ var wpcf7 = {
             updateSummary(); 
         };
 
-        function renderDynamicOptions(options, isInstant = false, preselected = {}) {
+        function renderDynamicOptions(options, isInstant = false, preselected = {}, storageRequirements = []) {
             const container = isInstant ? document.getElementById('instantDynamicConfigContainer') : document.getElementById('dynamicConfigContainer');
             container.innerHTML = '';
             

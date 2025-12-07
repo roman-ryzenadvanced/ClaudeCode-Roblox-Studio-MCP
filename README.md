@@ -20,28 +20,93 @@ First, setup GLM-4.6 with TRAE:
 ## 🎯 Available Agents
 
 ### OPUS Series
-1. **Claude Opus 4.5 Wrap**
-   - [Duplicate Agent](https://s.trae.ai/a/c5a3e9)
 
-2. **OPUS FRAMEWORK 4.5**
-   - [Duplicate Agent](https://s.trae.ai/a/114be4)
+<div align="center">
 
-3. **OPUS QA ENGINEER**
-   - [Duplicate Agent](https://s.trae.ai/a/01708c)
+<!-- Claude Opus 4.5 Wrap -->
+<table>
+<tr>
+<td align="center" width="200">
+<a href="https://s.trae.ai/a/c5a3e9">
+<img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgdmlld0JveD0iMCAwIDEyMCAxMjAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxjaXJjbGUgY3g9IjYwIiBjeT0iNjAiIHI9IjU4IiBmaWxsPSJ1cmwoI2dyYWQxKSIvPgo8ZGVmcz4KPGxpbmVhckdyYWRpZW50IGlkPSJncmFkMSIgeDE9IjAiIHkxPSIwIiB4Mj0iMTIwIiB5Mj0iMTIwIj4KPHN0b3Agb2Zmc2V0PSIwJSIgc3R5bGU9InN0b3AtY29sb3I6IzY2N2VlYSIvPgo8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0eWxlPSJzdG9wLWNvbG9yOiM3NjRiYTIiLz4KPC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPgo8cGF0aCBkPSJNNDAgNDBMNDAgODBMMTAwIDgwTDEwMCA0MEg0MFoiIGZpbGw9IndoaXRlIiBmaWxsLW9wYWNpdHk9IjAuOSIvPgo8cGF0aCBkPSJNNTAgNTBMNTAgNzBMMjAgNzBMMjAgNTBINTBaIiBmaWxsPSIjNGZjM2Y3Ii8+CjxjaXJjbGUgY3g9IjY1IiBjeT0iNjAiIHI9IjMiIGZpbGw9IiM0ZmMzZjciLz4KPGNpcmNsZSBjeD0iNzUiIGN5PSI2MCIgcj0iMyIgZmlsbD0iIzRmYzNmNyIvPgo8cGF0aCBkPSJNMzAgMzBMMzAgMjBMMTAwIDIwTDEwMCAzMEgzMFoiIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iMC44Ii8+Cjx0ZXh0IHg9IjYwIiB5PSI5NSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSJ3aGl0ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+T3B1cyA0LjU8L3RleHQ+Cjwvc3ZnPgo=" alt="Claude Opus 4.5 Wrap" style="width:120px;height:120px;">
+</a>
+<h4>Claude Opus 4.5 Wrap</h4>
+<p><i>Premium reasoning & creativity</i></p>
+</td>
+
+<!-- OPUS FRAMEWORK 4.5 -->
+<td align="center" width="200">
+<a href="https://s.trae.ai/a/114be4">
+<img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgdmlld0JveD0iMCAwIDEyMCAxMjAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiByeD0iMTUiIGZpbGw9InVybCgjZ3JhZDIpIi8+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9ImdyYWQyIiB4MT0iMCIgeTE9IjAiIHgyPSIxMjAiIHkyPSIxMjAiPgo8c3RvcCBvZmZzZXQ9IjAlIiBzdHlsZT0ic3RvcC1jb2xvcjojZmY2YjZiIi8+CjxzdG9wIG9mZnNldD0iMTAwJSIgc3R5bGU9InN0b3AtY29sb3I6IzRlY2RjNCIvPgo8L2xpbmVhckdyYWRpZW50Pgo8L2RlZnM+CjxyZWN0IHg9IjIwIiB5PSIyMCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIGZpbGw9Im5vbmUiIHJ4PSI1Ii8+CjxsaW5lIHgxPSI0MCIgeTE9IjQwIiB4Mj0iODAiIHkyPSI0MCIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIi8+CjxsaW5lIHgxPSI0MCIgeTE9IjYwIiB4Mj0iODAiIHkyPSI2MCIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIi8+CjxsaW5lIHgxPSI0MCIgeTE9IjgwIiB4Mj0iODAiIHkyPSI4MCIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIi8+CjxjaXJjbGUgY3g9IjMwIiBjeT0iNDAiIHI9IjMiIGZpbGw9IndoaXRlIi8+CjxjaXJjbGUgY3g9IjMwIiBjeT0iNjAiIHI9IjMiIGZpbGw9IndoaXRlIi8+CjxjaXJjbGUgY3g9IjMwIiBjeT0iODAiIHI9IjMiIGZpbGw9IndoaXRlIi8+Cjx0ZXh0IHg9IjYwIiB5PSIxMDAiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMCIgZmlsbD0id2hpdGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZyYW1ld29yazwvdGV4dD4KPC9zdmc+" alt="OPUS FRAMEWORK 4.5" style="width:120px;height:120px;">
+</a>
+<h4>OPUS FRAMEWORK 4.5</h4>
+<p><i>Structured development</i></p>
+</td>
+
+<!-- OPUS QA ENGINEER -->
+<td align="center" width="200">
+<a href="https://s.trae.ai/a/01708c">
+<img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgdmlld0JveD0iMCAwIDEyMCAxMjAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxjaXJjbGUgY3g9IjYwIiBjeT0iNjAiIHI9IjU4IiBmaWxsPSJ1cmwoI2dyYWQzKSIvPgo8ZGVmcz4KPGxpbmVhckdyYWRpZW50IGlkPSJncmFkMyIgeDE9IjAiIHkxPSIwIiB4Mj0iMTIwIiB5Mj0iMTIwIj4KPHN0b3Agb2Zmc2V0PSIwJSIgc3R5bGU9InN0b3AtY29sb3I6IzIzYTY1NSIvPgo8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0eWxlPSJzdG9wLWNvbG9yOiMxNmEzNGEiLz4KPC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPgo8cGF0aCBkPSJNNjAgMjBMMzAgNTBMMzAgOTBMMCA5MEwwIDMwTDMwIDMwTDYwIDBaIiBmaWxsPSJ3aGl0ZSIgZmlsbC1vcGFjaXR5PSIwLjkiLz4KPHBhdGggZD0iTTYwIDIwTDkwIDUwTDkwIDkwTDEyMCA5MEwxMjAgMzBMMzAgMzBMMTYwIDBaIiBmaWxsPSJ3aGl0ZSIgZmlsbC1vcGFjaXR5PSIwLjciLz4KPGNpcmNsZSBjeD0iNjAiIGN5PSI2NSIgcj0iOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxwYXRoIGQ9Ik02MCA1NyBMNjUgNjMgTCA1NSA2MyBaIiBmaWxsPSJ3aGl0ZSIvPgo8dGV4dCB4PSI2MCIgeT0iMTA1IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5RYSBFbmdpbmVlcjwvdGV4dD4KPC9zdmc+" alt="OPUS QA ENGINEER" style="width:120px;height:120px;">
+</a>
+<h4>OPUS QA ENGINEER</h4>
+<p><i>Quality & testing</i></p>
+</td>
+</tr>
+</table>
+
+</div>
 
 ### Specialized Agents
-4. **KIRO TRAE ULTRA X**
-   - [Duplicate Agent](https://s.trae.ai/a/25f7a7)
 
-5. **Apex Omni**
-   - [Duplicate Agent](https://s.trae.ai/a/4c48cd)
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="200">
+<a href="https://s.trae.ai/a/25f7a7">
+<img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgdmlld0JveD0iMCAwIDEyMCAxMjAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+Cjxwb2x5Z29uIHBvaW50cz0iNjAsMTAgMTAwLDQwIDEwMCw4MCA2MCwxMTAgMjAsODAgMjAsNDAiIGZpbGw9InVybCgjZ3JhZDQpIi8+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9ImdyYWQ0IiB4MT0iMCIgeTE9IjAiIHgyPSIxMjAiIHkyPSIxMjAiPgo8c3RvcCBvZmZzZXQ9IjAlIiBzdHlsZT0ic3RvcC1jb2xvcjojZmY5ODAwIi8+CjxzdG9wIG9mZnNldD0iMTAwJSIgc3R5bGU9InN0b3AtY29sb3I6I2ZmNTkwMCIvPgo8L2xpbmVhckdyYWRpZW50Pgo8L2RlZnM+Cjxwb2x5Z29uIHBvaW50cz0iNjAsMzUgODAsNTUgODAsNzUgNjAsOTUgNDAsNzUgNDAsNTUiIGZpbGw9IndoaXRlIiBmaWxsLW9wYWNpdHk9IjAuOSIvPgo8Y2lyY2xlIGN4PSI2MCIgY3k9IjY1IiByPSIxNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIzIi8+Cjx0ZXh0IHg9IjYwIiB5PSI2OSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjZmY5ODAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+S0lSTzwvdGV4dD4KPHRleHQgeD0iNjAiIHk9IjEwNSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEwIiBmaWxsPSJ3aGl0ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+VWx0cmEgWDwvdGV4dD4KPC9zdmc+" alt="KIRO TRAE ULTRA X" style="width:120px;height:120px;">
+</a>
+<h4>KIRO TRAE ULTRA X</h4>
+<p><i>Ultra-fast execution</i></p>
+</td>
+
+<td align="center" width="200">
+<a href="https://s.trae.ai/a/4c48cd">
+<img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgdmlld0JveD0iMCAwIDEyMCAxMjAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxjaXJjbGUgY3g9IjYwIiBjeT0iNjAiIHI9IjU4IiBmaWxsPSJ1cmwoI2dyYWQ1KSIvPgo8ZGVmcz4KPHJhZGlhbEdyYWRpZW50IGlkPSJncmFkNSIgY3g9IjYwIiBjeT0iNjAiIHI9IjU4Ij4KPHN0b3Agb2Zmc2V0PSIwJSIgc3R5bGU9InN0b3AtY29sb3I6IzhiNWM5NiIvPgo8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0eWxlPSJzdG9wLWNvbG9yOiMzNjhiM2QiLz4KPC9yYWRpYWxHcmFkaWVudD4KPC9kZWZzPgo8Y2lyY2xlIGN4PSI0MCIgY3k9IjQwIiByPSIxMiIgZmlsbD0id2hpdGUiIGZpbGwtb3BhY2l0eT0iMC45Ii8+CjxjaXJjbGUgY3g9IjgwIiBjeT0iNDAiIHI9IjEyIiBmaWxsPSJ3aGl0ZSIgZmlsbC1vcGFjaXR5PSIwLjkiLz4KPGNpcmNsZSBjeD0iNDAiIGN5PSI4MCIgcj0iMTIiIGZpbGw9IndoaXRlIiBmaWxsLW9wYWNpdHk9IjAuOSIvPgo8Y2lyY2xlIGN4PSI4MCIgY3k9IjgwIiByPSIxMiIgZmlsbD0id2hpdGUiIGZpbGwtb3BhY2l0eT0iMC45Ii8+CjxjaXJjbGUgY3g9IjYwIiBjeT0iNjAiIHI9IjE2IiBmaWxsPSJ3aGl0ZSIgZmlsbC1vcGFjaXR5PSIxIi8+CjxjaXJjbGUgY3g9IjYwIiBjeT0iNjAiIHI9IjgiIGZpbGw9IiM4YjVjOTYiLz4KPHRleHQgeD0iNjAiIHk9IjEwNSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEwIiBmaWxsPSJ3aGl0ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QXBleCBPbW5pPC90ZXh0Pgo8L3N2Zz4=" alt="Apex Omni" style="width:120px;height:120px;">
+</a>
+<h4>Apex Omni</h4>
+<p><i>All-purpose assistant</i></p>
+</td>
+</tr>
+</table>
+
+</div>
 
 ### Defense Series
-6. **Amnesia Defense**
-   - [Duplicate Agent](https://s.trae.ai/a/0bfb9e)
 
-7. **ANTI-AMNESIA v2**
-   - [Duplicate Agent](https://s.trae.ai/a/3f7075)
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="200">
+<a href="https://s.trae.ai/a/0bfb9e">
+<img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgdmlld0JveD0iMCAwIDEyMCAxMjAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiByeD0iMTUiIGZpbGw9InVybCgjZ3JhZDYpIi8+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9ImdyYWQ2IiB4MT0iMCIgeTE9IjAiIHgyPSIxMjAiIHkyPSIxMjAiPgo8c3RvcCBvZmZzZXQ9IjAlIiBzdHlsZT0ic3RvcC1jb2xvcjojMDA3YmZmIi8+CjxzdG9wIG9mZnNldD0iMTAwJSIgc3R5bGU9InN0b3AtY29sb3I6IzAwNTFiOSIvPgo8L2xpbmVhckdyYWRpZW50Pgo8L2RlZnM+CjxwYXRoIGQ9Ik02MCAzMEM0NSAwIDMwIDE1IDMwIDMwQzMwIDQ1IDQ1IDYwIDYwIDYwQzc1IDYwIDkwIDQ1IDkwIDMwQzkwIDE1IDc1IDAgNjAgMzBaIiBmaWxsPSJ3aGl0ZSIgZmlsbC1vcGFjaXR5PSIwLjkiLz4KPHJlY3QgeD0iMzUiIHk9IjQ1IiB3aWR0aD0iNTAiIGhlaWdodD0iNDAiIHJ4PSI1IiBmaWxsPSJ3aGl0ZSIgZmlsbC1vcGFjaXR5PSIwLjgiLz4KPGNpcmNsZSBjeD0iNjAiIGN5PSI0NSIgcj0iNyIgZmlsbD0iIzAwN2JmZiIvPgo8dGV4dCB4PSI2MCIgeT0iNzAiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzAwN2JmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiPk08L3RleHQ+Cjx0ZXh0IHg9IjYwIiB5PSIxMDUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMCIgZmlsbD0id2hpdGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkFtbmVzaWEgRGVmZW5zZTwvdGV4dD4KPC9zdmc+" alt="Amnesia Defense" style="width:120px;height:120px;">
+</a>
+<h4>Amnesia Defense</h4>
+<p><i>Memory protection</i></p>
+</td>
+
+<td align="center" width="200">
+<a href="https://s.trae.ai/a/3f7075">
+<img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgdmlld0JveD0iMCAwIDEyMCAxMjAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiByeD0iMTUiIGZpbGw9InVybCgjZ3JhZDcpIi8+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9ImdyYWQ3IiB4MT0iMCIgeTE9IjAiIHgyPSIxMjAiIHkyPSIxMjAiPgo8c3RvcCBvZmZzZXQ9IjAlIiBzdHlsZT0ic3RvcC1jb2xvcjojNjY3ZWVhIi8+CjxzdG9wIG9mZnNldD0iMTAwJSIgc3R5bGU9InN0b3AtY29sb3I6Izc2NGJhMiIvPgo8L2xpbmVhckdyYWRpZW50Pgo8L2RlZnM+CjxwYXRoIGQ9Ik02MCAyMENMjAgNDBMNDAgODBMMTAwIDgwTDEyMCA0MEw2MCAyMFoiIGZpbGw9IndoaXRlIiBmaWxsLW9wYWNpdHk9IjAuOSIvPgo8cGF0aCBkPSJNNDAgNDBMNDAgNzBMMjAgNzBMMjAgNDBINDBaIiBmaWxsPSIjNjY3ZWVhIi8+CjxjaXJjbGUgY3g9IjU1IiBjeT0iNTUiIHI9IjUiIGZpbGw9IndoaXRlIi8+CjxjaXJjbGUgY3g9Ijc1IiBjeT0iNTUiIHI9IjUiIGZpbGw9IndoaXRlIi8+Cjx0ZXh0IHg9IjYwIiB5PSI1OCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjNjY3ZWVhIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCI+djI8L3RleHQ+Cjx0ZXh0IHg9IjYwIiB5PSIxMDUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSI5IiBmaWxsPSJ3aGl0ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QU5USS1BTU5FU0lBPC90ZXh0Pgo8L3N2Zz4=" alt="ANTI-AMNESIA v2" style="width:120px;height:120px;">
+</a>
+<h4>ANTI-AMNESIA v2</h4>
+<p><i>Enhanced retention</i></p>
+</td>
+</tr>
+</table>
+
+</div>
 
 ---
 
